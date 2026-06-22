@@ -1,0 +1,40 @@
+import { Router, type IRouter } from "express";
+import healthRouter from "./health";
+import voteRouter from "./vote";
+import adminRouter from "./admin";
+import adminWikiRouter from "./admin-wiki";
+import adminVoteRouter from "./admin-vote";
+import adminDbRouter from "./admin-db";
+import adminLegalRouter from "./admin-legal";
+import adminI18nRouter from "./admin-i18n";
+import adminCacheRouter from "./admin-cache";
+import wikiPublicRouter from "./wiki-public";
+import legalPublicRouter from "./legal";
+import i18nPublicRouter from "./i18n-public";
+import discordRouter from "./discord";
+import minecraftRouter from "./minecraft";
+import playGuideRouter from "./play-guide";
+import announcementsRouter from "./announcements";
+import newsRouter from "./news";
+
+const router: IRouter = Router();
+
+router.use(healthRouter);
+router.use(voteRouter);
+router.use(wikiPublicRouter);
+router.use(legalPublicRouter);
+router.use(adminRouter);
+router.use(adminWikiRouter);
+router.use(adminVoteRouter);
+router.use(adminDbRouter);
+router.use(adminLegalRouter);
+router.use(adminI18nRouter);
+router.use(adminCacheRouter);
+router.use(i18nPublicRouter);
+router.use(discordRouter);
+router.use(minecraftRouter);
+router.use(playGuideRouter);
+router.use(announcementsRouter);
+router.use(newsRouter);
+
+export default router;
